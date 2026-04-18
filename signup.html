@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Signup | AI Career Predictor</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;font-family:"Poppins",sans-serif;}
+  body{
+    background:linear-gradient(135deg,#141e30,#243b55);
+    color:#fff;display:flex;justify-content:center;align-items:center;
+    height:100vh;
+  }
+  .card{
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    width:360px;
+    padding:45px 35px;
+    text-align:center;
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+  }
+  h2{margin-bottom:25px;color:#57d9ff;}
+  input{
+    width:100%;padding:12px;margin:10px 0;border:none;
+    border-radius:8px;font-size:15px;
+  }
+  input:focus{outline:2px solid #57d9ff;}
+  button{
+    width:100%;padding:12px;margin-top:10px;
+    background:#57d9ff;border:none;border-radius:8px;
+    font-size:16px;font-weight:bold;color:#121212;
+    cursor:pointer;transition:0.3s;
+  }
+  button:hover{background:#42c0e0;}
+  a{color:#57d9ff;text-decoration:none;font-size:14px;}
+  a:hover{text-decoration:underline;}
+</style>
+</head>
+<body>
+  <div class="card">
+    <h2>Create Account</h2>
+    <form method="POST" action="/signup">
+      <input type="text" name="username" placeholder="Username" required>
+      <input type="password" name="password" placeholder="Password" required>
+      <button type="submit">Sign Up</button>
+    </form>
+    <p style="margin-top:15px;">Already registered? <a href="/login">Login here</a></p>
+  </div>
+</body>
+</html>
